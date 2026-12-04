@@ -1,0 +1,10 @@
+# Environment & secrets (mis. kredensial PostgreSQL)
+.env
+.pgpass
+
+# Logs
+*.log
+
+# OS & editor
+.DS_Store
+.vscode/
